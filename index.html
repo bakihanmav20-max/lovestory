@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Amran ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{  overflow:auto;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(
+        -45deg,
+        #000000,
+        #1a0000,
+        #4b0015,
+        #800020,
+        #4b0015,
+        #000000
+    );
+    background-size:400% 400%;
+    animation:bgAnimation 15s ease infinite;
+}
+
+@keyframes bgAnimation{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    width:90%;
+    max-width:850px;
+    padding:35px;
+    text-align:center;
+    background:rgba(0,0,0,0.45);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    border:1px solid rgba(128,0,32,0.5);
+    box-shadow:0 0 40px rgba(128,0,32,0.4);
+    color:white;
+    z-index:2;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:15px;
+    color:#e8c6cf;
+}
+
+.subtitle{
+    color:#d6b3bc;
+    margin-bottom:25px;
+}
+
+.picture-frame{
+    width:280px;
+    height:280px;
+    margin:auto;
+    border:3px solid #800020;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(128,0,32,0.7);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(255,255,255,0.05);
+}
+
+.picture-frame img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.placeholder{
+    color:#d6b3bc;
+    padding:20px;
+}
+
+.message{
+    margin-top:30px;
+    font-size:1.1rem;
+    line-height:1.9;
+    color:#f5e9ed;
+}
+
+.message span{
+    color:#ffb6c1;
+    font-weight:600;
+}
+
+.music{
+    margin-top:30px;
+}
+
+.music h2{
+    margin-bottom:10px;
+    color:#e8c6cf;
+}
+
+audio{
+    width:100%;
+}
+
+.footer{
+    margin-top:25px;
+    color:#d6b3bc;
+    font-style:italic;
+}
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    color:#800020;
+    text-shadow:0 0 20px #800020;
+    animation:floatUp linear forwards;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>For Amran ❤️</h1>
+
+    <p class="subtitle">
+        A small piece of my heart, dedicated to you.
+    </p>
+
+    <div class="picture-frame">
+
+        <!-- Replace with your image -->
+        <!-- Example:
+        <img src="amran.jpg" alt="Amran">
+        -->
+
+        <div class="placeholder">
+            <img src = "Amran.jpg"alt "My Love">
+        </div>
+
+    </div>
+
+    <div class="message">
+
+        Dear <span>Amran</span>,
+
+        <br><br>
+
+        Some feelings are too deep to fit into words, but if I had to try,
+        I would say that you have become one of the most special people in my life.
+
+        <br><br>
+
+        You occupy my thoughts in the quiet moments and bring warmth to my heart
+        in ways I never expected. Every conversation, every memory, and every smile
+        connected to you has left a mark on me that time cannot erase.
+
+        <br><br>
+
+        There is something beautiful about the way you make ordinary days feel extraordinary.
+        Your presence brings comfort, happiness, and a feeling that is difficult to describe.
+
+        <br><br>
+
+        No matter where life takes us, I will always cherish the memories we've shared
+        and the feelings I carry for you.
+
+        <br><br>
+
+        Thank you for being someone who means so much to me.
+
+        <br><br>
+
+        ❤️ Forever Thinking About You ❤️
+
+    </div>
+
+    <div class="music">
+        <h2>Our Song 🎵</h2>
+
+        <audio controls autoplay loop>
+            <source src= "GIVĒON - RATHER BE (Official Music Video) [Yd1smtHpxaY].mp3" type="audio/mpeg">
+        </audio>
+
+        <p style="margin-top:10px;">
+        </p>
+    </div>
+
+    <div class="footer">
+        Made with love ❤️
+    </div>
+
+</div>
+
+<script>
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML = "❤";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize = (15 + Math.random() * 30) + "px";
+
+    heart.style.animationDuration = (5 + Math.random() * 6) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },11000);
+}
+
+setInterval(createHeart,250);
+
+</script>
+
+</body>
+</html>
